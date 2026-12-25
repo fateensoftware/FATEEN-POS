@@ -7,9 +7,11 @@
 Business software for restaurants, shops and companies.<br/>
 In Arabic, works offline, made in Aswan, Egypt.
 
-<a href="https://fateen1.me"><img src="https://img.shields.io/badge/Website-FF9A1F?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website" /></a>
-<a href="https://www.instagram.com/fateen.digital_solutions"><img src="https://img.shields.io/badge/Instagram-0F0F0F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.tiktok.com/@fateen.digital.solutions"><img src="https://img.shields.io/badge/TikTok-0F0F0F?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.getfateen.com"><img src="https://img.shields.io/badge/Website-FF9A1F?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website" /></a>
+<a href="https://www.instagram.com/fateen.software/"><img src="https://img.shields.io/badge/Instagram-0F0F0F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.tiktok.com/@fateen.software"><img src="https://img.shields.io/badge/TikTok-0F0F0F?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.facebook.com/fateen.software"><img src="https://img.shields.io/badge/Facebook-0F0F0F?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.youtube.com/@fateen.software"><img src="https://img.shields.io/badge/YouTube-0F0F0F?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="mailto:keromenaolm@gmail.com"><img src="https://img.shields.io/badge/Email-FF9A1F?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 
 </div>
