@@ -12,6 +12,7 @@ In Arabic, works offline, made in Aswan, Egypt.
 <a href="https://www.tiktok.com/@fateen.software"><img src="https://img.shields.io/badge/TikTok-0F0F0F?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 <a href="https://www.facebook.com/fateen.software"><img src="https://img.shields.io/badge/Facebook-0F0F0F?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="https://www.youtube.com/@fateen.software"><img src="https://img.shields.io/badge/YouTube-0F0F0F?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://wa.me/201556460155"><img src="https://img.shields.io/badge/WhatsApp-FF9A1F?style=for-the-badge&logo=whatsapp&logoColor=black" alt="WhatsApp" /></a>
 <a href="mailto:keromenaolm@gmail.com"><img src="https://img.shields.io/badge/Email-FF9A1F?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 
 </div>
@@ -66,7 +67,7 @@ We build the systems that run a business day to day: sales, stock, expenses and 
 
 <div align="center">
 
-**Have a business to run? [Talk to us](mailto:keromenaolm@gmail.com)**
+**Have a business to run? [Talk to us on WhatsApp](https://wa.me/201556460155) or call 01556460155**
 
 <sub>© 2026 Fateen Business Software · Aswan, Egypt</sub>
 
